@@ -146,7 +146,7 @@ The following image represents the overall cloud ETL architecture.
 
 <div align="center">
 
-<img src="images/architecture_diagram.png" width="95%" alt="ETL Architecture Diagram" />
+<img src="Images/Images/architecture_diagram.png" width="95%" alt="ETL Architecture Diagram" />
 
 </div>
 
@@ -156,7 +156,7 @@ The Airflow dashboard shows that the ETL pipeline executed successfully.
 
 <div align="center">
 
-<img src="images/airflow_success.png" width="90%" alt="Apache Airflow Successful Execution" />
+<img src="Images/Images/airflow_success.png" width="90%" alt="Apache Airflow Successful Execution" />
 
 </div>
 
@@ -166,7 +166,7 @@ The final CSV dataset was successfully uploaded to the Amazon S3 bucket.
 
 <div align="center">
 
-<img src="images/s3_output.png" width="90%" alt="Amazon S3 Output" />
+<img src="Images/Images/s3_output.png" width="90%" alt="Amazon S3 Output" />
 
 </div>
 
